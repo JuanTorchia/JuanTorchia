@@ -32,7 +32,7 @@ I build production-shaped tools and publish the evidence: marketplace plugins, r
 
 | Signal | Evidence |
 |---|---|
-| Shipped tooling | VS Code extensions and JetBrains plugins: an X.509 certificate viewer, an HAProxy language server, and an nginx config linter |
+| Shipped tooling | VS Code extensions and JetBrains plugins: an X.509 certificate viewer, an HAProxy language server, and nginx and Apache config linters |
 | Public traction | Live download stats from JetBrains Marketplace, VS Code Marketplace, and Open VSX |
 | Security depth | PKI, X.509, TLS lint against Mozilla guidelines, digital signatures, post-quantum signing, Auth0 approval flows |
 | Architecture depth | Java/Spring modernization, PostgreSQL-backed benchmarks, observability labs |
@@ -52,6 +52,7 @@ I ship editor tooling that people can install from real marketplaces, not only c
 | [CertView for VS Code](https://marketplace.visualstudio.com/items?itemName=gmm.certview) | X.509 certificate viewer for VS Code: certificates, CSRs, CRLs, keys, chains, PKCS#12 and JKS/JCEKS keystores, offline. Certificate Radar for workspace-wide expiry and weak-key checks, PEM bundle review, ASN.1 view, and convert to PEM, generate self-signed and compare certificates. | ![CertView VS Code extension version](https://vsmarketplacebadges.dev/version-short/gmm.certview.svg?subject=version&style=flat-square&color=0078d4) ![CertView VS Code Marketplace installs](https://vsmarketplacebadges.dev/installs-short/gmm.certview.svg?subject=installs&style=flat-square&color=0078d4) [![CertView Open VSX downloads](https://img.shields.io/open-vsx/dt/gmm/certview?style=flat-square&label=open%20vsx)](https://open-vsx.org/extension/gmm/certview) |
 | [HAProxy Config for VS Code](https://marketplace.visualstudio.com/items?itemName=gmm.gmm-haproxy-vscode) | HAProxy language server: version-aware validation, routing logic lint (rules HAProxy evaluates in a different order, unreachable `use_backend`, missing timeouts), TLS lint against Mozilla Server Side TLS, and certificate checks for `crt` and `crt-list` files. Plus completions, hover docs, snippets and formatting. | ![HAProxy Config VS Code extension version](https://vsmarketplacebadges.dev/version-short/gmm.gmm-haproxy-vscode.svg?subject=version&style=flat-square&color=0078d4) ![HAProxy Config VS Code Marketplace installs](https://vsmarketplacebadges.dev/installs-short/gmm.gmm-haproxy-vscode.svg?subject=installs&style=flat-square&color=0078d4) [![HAProxy Config Open VSX downloads](https://img.shields.io/open-vsx/dt/gmm/gmm-haproxy-vscode?style=flat-square&label=open%20vsx)](https://open-vsx.org/extension/gmm/gmm-haproxy-vscode) |
 | [NGINX Config for VS Code](https://marketplace.visualstudio.com/items?itemName=gmm.gmm-nginx-vscode) | nginx config linter and language server: 841 directives from nginx and its official modules, context-aware completion and hover docs, TLS lint against Mozilla Server Side TLS, details of the certificate each `ssl_certificate` points to, a formatter that never adds or removes lines, and Open in CertView. | ![NGINX Config VS Code extension version](https://vsmarketplacebadges.dev/version-short/gmm.gmm-nginx-vscode.svg?subject=version&style=flat-square&color=0078d4) ![NGINX Config VS Code Marketplace installs](https://vsmarketplacebadges.dev/installs-short/gmm.gmm-nginx-vscode.svg?subject=installs&style=flat-square&color=0078d4) [![NGINX Config Open VSX downloads](https://img.shields.io/open-vsx/dt/gmm/gmm-nginx-vscode?style=flat-square&label=open%20vsx)](https://open-vsx.org/extension/gmm/gmm-nginx-vscode) |
+| [Apache Config for VS Code](https://gmmhub.net/products/apache-config-vscode) | Apache httpd and `.htaccess` linter and language server: 731 directives of httpd 2.4 and its official modules with argument counts from httpd's command tables, context and AllowOverride checks, mod_rewrite flag and regex checks, TLS and security lint, certificate details, a formatter that never adds or removes lines, and Open in CertView. | ![Apache Config VS Code extension version](https://vsmarketplacebadges.dev/version-short/gmm.gmm-apache-vscode.svg?subject=version&style=flat-square&color=0078d4) ![Apache Config VS Code Marketplace installs](https://vsmarketplacebadges.dev/installs-short/gmm.gmm-apache-vscode.svg?subject=installs&style=flat-square&color=0078d4) [![Apache Config Open VSX downloads](https://img.shields.io/open-vsx/dt/gmm/gmm-apache-vscode?style=flat-square&label=open%20vsx)](https://open-vsx.org/extension/gmm/gmm-apache-vscode) |
 | [HAProxy Language Support for JetBrains IDEs](https://plugins.jetbrains.com/plugin/35273-haproxy-language-support) | The same HAProxy language server as a JetBrains plugin for IntelliJ IDEA, PyCharm, and other JetBrains IDEs: version-aware validation, routing and TLS lint, certificate checks behind `crt` and `crt-list`, completions, hover docs, and backend navigation. | ![HAProxy Language Support JetBrains plugin version](https://img.shields.io/jetbrains/plugin/v/35273?style=flat-square&logo=jetbrains&label=version) ![HAProxy Language Support JetBrains Marketplace downloads](https://img.shields.io/jetbrains/plugin/d/35273?style=flat-square&logo=jetbrains&label=downloads) |
 
 ---
@@ -61,7 +62,7 @@ I ship editor tooling that people can install from real marketplaces, not only c
 | Problem I care about | Public work | Evidence |
 |---|---|---|
 | Make certificate-heavy workflows less painful inside IDEs | [CertView for VS Code](https://github.com/JuanTorchia/certificate-viewer-open-vscode), [CertView X.509 for JetBrains](https://github.com/JuanTorchia/certificate-viewer-open) | Marketplace plugins, offline inspection, Certificate Radar, keystore support, real download signal |
-| Treat infrastructure config like code, not paste-in-terminal folklore | [HAProxy Config for VS Code](https://github.com/JuanTorchia/gmm-haproxy-vscode), [HAProxy Language Support for JetBrains](https://github.com/JuanTorchia/gmm-haproxy-jetbrains), [NGINX Config for VS Code](https://github.com/JuanTorchia/gmm-nginx-vscode) | Language servers with validation, routing lint, TLS lint, and certificate checks for HAProxy and nginx |
+| Treat infrastructure config like code, not paste-in-terminal folklore | [HAProxy Config for VS Code](https://github.com/JuanTorchia/gmm-haproxy-vscode), [HAProxy Language Support for JetBrains](https://github.com/JuanTorchia/gmm-haproxy-jetbrains), [NGINX Config for VS Code](https://github.com/JuanTorchia/gmm-nginx-vscode), [Apache Config for VS Code](https://github.com/JuanTorchia/gmm-apache-vscode) | Language servers with validation, routing lint, TLS lint, and certificate checks for HAProxy, nginx, and Apache |
 | Keep AI agents useful without removing human control | [GreenGate](https://github.com/JuanTorchia/greengate) | Auth0 CIBA approval flow, Gemini, audit-oriented agent actions |
 | Prepare signature systems for crypto-agility | [Post-Quantum Signing](https://github.com/JuanTorchia/pq-signing-demo) | ML-DSA, SLH-DSA, ECDSA, hybrid signing, software-HSM style prototype |
 | Modernize Java systems with evidence instead of vibes | [modern-java-upgrade-lab](https://github.com/JuanTorchia/modern-java-upgrade-lab), [hikaricp-pool-experiment](https://github.com/JuanTorchia/hikaricp-pool-experiment), [opentelemetry-spring-boot-lab](https://github.com/JuanTorchia/opentelemetry-spring-boot-lab) | Migration reports, PostgreSQL/k6 experiments, observability labs |
@@ -134,7 +135,7 @@ positioning:
     - "PKI and X.509 tooling"
     - "digital signatures"
     - "IDE plugins for certificate and infrastructure workflows"
-    - "HAProxy and nginx configuration tooling"
+    - "HAProxy, nginx, and Apache configuration tooling"
     - "secure backend systems"
     - "Java and Spring Boot modernization"
     - "Next.js and TypeScript product engineering"
@@ -168,6 +169,7 @@ not_just_keywords:
 | [CertView X.509 for JetBrains](https://github.com/JuanTorchia/certificate-viewer-open) | Adds certificate, CSR, CRL, PKCS#7 and Java keystore inspection inside JetBrains IDEs, with the same Certificate Radar, PEM bundle review, ASN.1 view, and convert/generate/compare tools. | Published on the JetBrains Marketplace as [CertView X.509](https://gmmhub.net/products/certview-jetbrains), the most downloaded GMM plugin. Free, offline, no telemetry. |
 | [HAProxy Config for VS Code](https://github.com/JuanTorchia/gmm-haproxy-vscode) | Adds HAProxy syntax highlighting, version-aware validation, routing logic lint, TLS lint against Mozilla Server Side TLS, certificate hover and diagnostics for `crt`, `crt-list` and `ca-file`, completions, hover docs, snippets, formatting, and go-to-definition. | Published on the VS Code Marketplace as [`gmm.gmm-haproxy-vscode`](https://gmmhub.net/products/haproxy-config-vscode) and on Open VSX for Cursor and VSCodium; built for real infra config editing. Try the [online HAProxy config check](https://gmmhub.net/haproxy-config-check). |
 | [NGINX Config for VS Code](https://github.com/JuanTorchia/gmm-nginx-vscode) | nginx language server with a catalog of 841 directives across 101 modules, diagnostics for unknown or misplaced directives, TLS lint against Mozilla Server Side TLS with quick fixes, hover with the referenced certificate's subject, SANs and expiry, a re-indent-only formatter, and an Open in CertView CodeLens. | Published on the VS Code Marketplace as `gmm.gmm-nginx-vscode` and on Open VSX; shares rule IDs and suppression comments with HAProxy Config. |
+| [Apache Config for VS Code](https://github.com/JuanTorchia/gmm-apache-vscode) | Apache httpd and `.htaccess` language server with a catalog of 731 directives, diagnostics for directives outside their context or AllowOverride class, mod_rewrite checks, TLS lint against Mozilla Server Side TLS, a conservative security lint, certificate checks, a re-indent-only formatter, and an Open in CertView CodeLens. Product page: [gmmhub.net](https://gmmhub.net/products/apache-config-vscode). | Published on the VS Code Marketplace as `gmm.gmm-apache-vscode` and on Open VSX; shares rule IDs and suppression comments with NGINX Config and HAProxy Config. |
 | [HAProxy Language Support for JetBrains](https://github.com/JuanTorchia/gmm-haproxy-jetbrains) | Brings HAProxy highlighting, version-aware validation, routing and TLS lint, certificate checks for `crt` and `crt-list`, completions, hover docs, go-to-definition, and backend rename to JetBrains IDEs. | Published on the [JetBrains Marketplace](https://gmmhub.net/products/haproxy-jetbrains); runs the same language server as the VS Code extension, pinned by version and SHA-256. |
 
 ---
@@ -175,7 +177,7 @@ not_just_keywords:
 ## Currently Building
 
 - Hardening **CertView** parsing, diagnostics, Marketplace polish, and contributor workflow.
-- Improving **HAProxy Config** and **NGINX Config** around production-shaped validation, TLS lint, and certificate checks.
+- Improving **HAProxy Config**, **NGINX Config**, and **Apache Config** around production-shaped validation, TLS lint, and certificate checks.
 - Expanding **juanchi.dev** as a bilingual engineering lab with AI-assisted editorial pipelines.
 - Building reproducible Java enterprise runtime benchmarks instead of framework folklore.
 - Starting deeper **Rust and Go** systems/tooling work, including a future Rust-based PKI direction.
@@ -190,6 +192,7 @@ not_just_keywords:
 | [gmm-haproxy-vscode](https://github.com/JuanTorchia/gmm-haproxy-vscode) | HAProxy language tooling for real config editing. | TypeScript, VS Code Extension API, HAProxy |
 | [gmm-haproxy-jetbrains](https://github.com/JuanTorchia/gmm-haproxy-jetbrains) | JetBrains plugin that runs the HAProxy language server through the platform LSP support. | Kotlin, IntelliJ Platform, LSP, HAProxy |
 | [gmm-nginx-vscode](https://github.com/JuanTorchia/gmm-nginx-vscode) | nginx language server and config linter for VS Code and Open VSX. | TypeScript, VS Code Extension API, LSP, nginx |
+| [gmm-apache-vscode](https://github.com/JuanTorchia/gmm-apache-vscode) | Apache httpd and .htaccess language server and config linter for VS Code and Open VSX. | TypeScript, VS Code Extension API, LSP, Apache httpd |
 | [greengate](https://github.com/JuanTorchia/greengate) | Human-approved AI agents using Auth0 CIBA and Gemini. | Next.js, Auth0, Gemini, PostgreSQL |
 | [pq-signing-demo](https://github.com/JuanTorchia/pq-signing-demo) | Post-quantum and hybrid signing prototype. | TypeScript, ML-DSA, SLH-DSA, ECDSA |
 | [awesome-curated](https://github.com/JuanTorchia/awesome-curated) | Auto-curated developer-tool roster with scoring and AI enrichment. | Next.js, GitHub APIs, AI curation |
@@ -228,7 +231,7 @@ I use GitHub as a public engineering lab: small proofs, focused tools, moderniza
 - **Security and trust**: PKI, X.509, digital signatures, post-quantum signing, auth workflows.
 - **Backend and operations**: Java, Spring Boot, PostgreSQL, observability, load experiments, upgrade paths.
 - **AI-assisted engineering**: agent approval flows, curated tooling, coding-agent harnesses, validation loops.
-- **IDE tooling**: VS Code extensions and JetBrains plugins that bring certificates, HAProxy, and nginx configs closer to the editor.
+- **IDE tooling**: VS Code extensions and JetBrains plugins that bring certificates, HAProxy, nginx, and Apache configs closer to the editor.
 
 ---
 
