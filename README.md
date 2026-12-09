@@ -68,12 +68,15 @@ I ship editor tooling that people can install from real marketplaces, not only c
 
 | Problem I care about | Public work | Evidence |
 |---|---|---|
+| Let APIs and agent tools charge without taking custody of funds | [MeterKit](https://github.com/JuanTorchia/meterkit) | Open-source TypeScript SDK, CLI, MCP and gateway quickstarts for USDC payments on Solana; public demo and reproducible devnet flow |
+| Make agent follow-through and document signing auditable | [DueBack](https://github.com/JuanTorchia/dueback), [SignLatch](https://github.com/JuanTorchia/signlatch) | Proof-of-done workflow, human approval latch, provider-backed e-sign lifecycle, test harnesses and public evidence |
 | Make certificate-heavy workflows less painful inside IDEs | [CertView for VS Code](https://github.com/JuanTorchia/certificate-viewer-open-vscode), [CertView X.509 for JetBrains](https://github.com/JuanTorchia/X-509-Certificate-Viewer) | Marketplace plugins, offline inspection, Certificate Radar, local development CA, keystore management, real download signal |
 | Treat infrastructure config like code, not paste-in-terminal folklore | [HAProxy Config for VS Code](https://github.com/JuanTorchia/gmm-haproxy-vscode), [HAProxy Language Support for JetBrains](https://github.com/JuanTorchia/gmm-haproxy-jetbrains), [NGINX Config for VS Code](https://github.com/JuanTorchia/gmm-nginx-vscode), [NGINX Config for JetBrains](https://github.com/JuanTorchia/gmm-nginx-jetbrains), [Apache Config for VS Code](https://github.com/JuanTorchia/gmm-apache-vscode), [Caddyfile for VS Code](https://github.com/JuanTorchia/gmm-caddy-vscode), [Caddyfile for JetBrains](https://github.com/JuanTorchia/gmm-caddy-jetbrains), [Traefik Config for VS Code](https://github.com/JuanTorchia/gmm-traefik-vscode), [Traefik Config for JetBrains](https://github.com/JuanTorchia/gmm-traefik-jetbrains), [VCL Config for VS Code](https://github.com/JuanTorchia/gmm-varnish-vscode), [VCL Config for JetBrains](https://github.com/JuanTorchia/gmm-varnish-jetbrains) | Language servers for HAProxy, nginx, Apache, Caddy, Traefik, and Varnish/Vinyl Cache |
 | Keep AI agents useful without removing human control | [GreenGate](https://github.com/JuanTorchia/greengate) | Auth0 CIBA approval flow, Gemini, audit-oriented agent actions |
 | Prepare signature systems for crypto-agility | [Post-Quantum Signing](https://github.com/JuanTorchia/pq-signing-demo) | ML-DSA, SLH-DSA, ECDSA, hybrid signing, software-HSM style prototype |
 | Modernize Java systems with evidence instead of vibes | [modern-java-upgrade-lab](https://github.com/JuanTorchia/modern-java-upgrade-lab), [hikaricp-pool-experiment](https://github.com/JuanTorchia/hikaricp-pool-experiment), [opentelemetry-spring-boot-lab](https://github.com/JuanTorchia/opentelemetry-spring-boot-lab) | Migration reports, PostgreSQL/k6 experiments, observability labs |
 | Build a public engineering lab, not a private pile of notes | [juanchi.dev](https://juanchi.dev/en), [Awesome Curated](https://github.com/JuanTorchia/awesome-curated) | Bilingual writing, curated tooling, reproducible experiments |
+| Turn public transport data into something people can hear | [AMBA Trenes Sonoros](https://amba-trenes-sonoros.vercel.app), [Bondi Sonoro](https://bondi-sonoro.vercel.app) | Live, browser-based sonification experiments built from Buenos Aires open transit data |
 | Move deeper into systems tooling | Rust and Go experiments, including Lode and future PKI services | Early lower-level tooling direction with security and developer-experience focus |
 
 ---
@@ -220,6 +223,23 @@ not_just_keywords:
 | [modern-java-upgrade-lab](https://github.com/JuanTorchia/modern-java-upgrade-lab) | Evidence-based Java modernization reports. | Java, migration analysis |
 | [hikaricp-pool-experiment](https://github.com/JuanTorchia/hikaricp-pool-experiment) | Reproducible HikariCP pool exhaustion experiment. | Spring Boot, PostgreSQL, k6 |
 | [opentelemetry-spring-boot-lab](https://github.com/JuanTorchia/opentelemetry-spring-boot-lab) | Observability lab for Spring Boot systems. | Java, Spring Boot, OpenTelemetry |
+| [meterkit](https://github.com/JuanTorchia/meterkit) | Non-custodial USDC payments for APIs and MCP tools. | TypeScript, Solana, USDC, x402, MCP |
+| [dueback](https://github.com/JuanTorchia/dueback) | Proof-of-done workflow for durable consumer follow-through. | TypeScript, Next.js, Firebase, Gemini |
+| [signlatch](https://github.com/JuanTorchia/signlatch) | Human authority and verified completion for agentic document signing. | TypeScript, Next.js, Foxit eSign, PostgreSQL |
+| [amba-trenes-sonoros](https://github.com/JuanTorchia/amba-trenes-sonoros) | Generative music driven by AMBA train schedules. | TypeScript, Next.js, Web Audio, GTFS |
+| [bondi-sonoro](https://github.com/JuanTorchia/bondi-sonoro) | Real-time sonification of Buenos Aires buses. | TypeScript, Next.js, Web Audio, GTFS |
+| [browser-llm-demo](https://github.com/JuanTorchia/browser-llm-demo) | A local-first LLM running entirely in the browser. | TypeScript, Next.js, Transformers.js, WebGPU |
+| [hyperframes-explains-itself](https://github.com/JuanTorchia/hyperframes-explains-itself) | Reproducible tutorial, experiments and rendered evidence for HyperFrames. | HTML, JavaScript, video tooling |
+| [digital-credit-field-guide](https://github.com/JuanTorchia/digital-credit-field-guide) | Source-led field guide and auditable case study for digital credit. | TypeScript, Next.js, MDX, evidence-led research |
+| [prismavsjdbc](https://github.com/JuanTorchia/prismavsjdbc) | Reproducible PostgreSQL comparison between Prisma and JDBC. | Java, Node.js, PostgreSQL, Docker |
+| [retry-resilience-experiment](https://github.com/JuanTorchia/retry-resilience-experiment) | Reproducible retry and resilience experiment under load. | Java, Spring Boot, k6, Docker |
+| [enterprise-runtime-lab](https://github.com/JuanTorchia/enterprise-runtime-lab) | Runtime comparison for Spring Boot and embedded GlassFish. | Java, PostgreSQL, Docker, k6 |
+| [springboot-jvm-2026](https://github.com/JuanTorchia/springboot-jvm-2026) | Measured Spring Boot startup lab across JVM and native modes. | Java, Spring Boot, GraalVM, Docker |
+| [typescript-patterns](https://github.com/JuanTorchia/typescript-patterns) | Runnable TypeScript patterns for production code. | TypeScript, type design, learning resources |
+| [typescript7-demo](https://github.com/JuanTorchia/typescript7-demo) | TypeScript 7 preview benchmark and migration scanner. | TypeScript, JavaScript, performance |
+| [node-native-core-bridge](https://github.com/JuanTorchia/node-native-core-bridge) | Zero-copy bridge benchmark between Node.js and a native core. | TypeScript, native interop, shared memory |
+| [nextjs-perf-demo](https://github.com/JuanTorchia/nextjs-perf-demo) | Side-by-side Next.js performance comparison. | TypeScript, Next.js, ISR, Server Components |
+| [docker-nextjs-starter](https://github.com/JuanTorchia/docker-nextjs-starter) | Production-shaped Next.js container starter. | Docker, Next.js, nginx, PostgreSQL |
 
 More experiments live in [juanchi.dev/lab](https://juanchi.dev/en#lab) and across my public repositories.
 
