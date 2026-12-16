@@ -32,7 +32,7 @@ I build production-shaped tools and publish the evidence: marketplace plugins, r
 
 | Signal | Evidence |
 |---|---|
-| Shipped tooling | Seven VS Code extensions and six JetBrains plugins for X.509, HAProxy, NGINX, Apache, Caddy, Traefik and VCL. Batch & CMD is available as a signed GitHub release. |
+| Shipped tooling | Seven VS Code extensions and six JetBrains plugins for X.509, HAProxy, NGINX, Apache, Caddy, Traefik and VCL, plus Batch & CMD as a signed GitHub release and an Orca plugin for Gitea, Forgejo and Codeberg issues. |
 | Public traction | Live download stats from JetBrains Marketplace, VS Code Marketplace, and Open VSX |
 | Security depth | PKI, X.509, TLS lint against Mozilla and TLSRef profiles, digital signatures, post-quantum signing, Auth0 approval flows |
 | Architecture depth | Java/Spring modernization, PostgreSQL-backed benchmarks, observability labs |
@@ -74,6 +74,14 @@ The Marketplace column shows the latest approved release at the time of the chec
 | [VCL Config](https://gmmhub.net/products/vcl-config-jetbrains) | [0.4.1](https://plugins.jetbrains.com/plugin/37188-vcl-config)<br>![VCL Config JetBrains plugin version](https://img.shields.io/jetbrains/plugin/v/37188?style=flat-square&logo=jetbrains&label=stable) ![VCL Config JetBrains Marketplace downloads](https://img.shields.io/jetbrains/plugin/d/37188?style=flat-square&logo=jetbrains&label=downloads) | Check VMOD imports and backend references across included files. Navigate VCL definitions and flag migration issues for Vinyl Cache 9.x. | [v0.4.2](https://github.com/JuanTorchia/gmm-varnish-jetbrains/tree/v0.4.2) |
 | [Batch & CMD Script Support](https://gmmhub.net/products/batch-cmd-jetbrains) | [First approval pending](https://plugins.jetbrains.com/plugin/37277-batch--cmd-script-support-gmm-) | [Install the signed ZIP from GitHub](https://github.com/JuanTorchia/gmm-batch-jetbrains/releases/tag/v0.2.0). Edit `.bat` and `.cmd` scripts with a native parser, 15 inspections, quick fixes and rename support. Run scripts on Windows. | [v0.2.0](https://github.com/JuanTorchia/gmm-batch-jetbrains/releases/tag/v0.2.0) |
 
+### Orca
+
+Community plugin published in the Orca Plugin Catalog and open source on GitHub.
+
+| Product | Version | What you can do | Links |
+|---|---|---|---|
+| [GMM Gitea & Forgejo Issues](https://www.onorca.dev/plugins/JuanTorchia/gmm-gitea-orca) | [v0.1.0](https://github.com/JuanTorchia/gmm-gitea-orca/releases/tag/v0.1.0) | Browse and filter Gitea, Forgejo and Codeberg issues across multiple servers, comment or close/reopen issues and start Orca workspaces from an issue. | [Orca Plugin Catalog](https://www.onorca.dev/plugins/JuanTorchia/gmm-gitea-orca) · [GitHub](https://github.com/JuanTorchia/gmm-gitea-orca) |
+
 ---
 
 ## Selected Work by Problem
@@ -84,6 +92,7 @@ The Marketplace column shows the latest approved release at the time of the chec
 | Make agent follow-through and document signing auditable | [DueBack](https://github.com/JuanTorchia/dueback), [SignLatch](https://github.com/JuanTorchia/signlatch) | [DueBack](https://bulbasour-503317.web.app) tracks a company’s promise until the evidence shows it was fulfilled. [SignLatch](https://signlatch.juanchi.dev) ties approval to the exact document and recipients before Foxit eSign. |
 | Make certificate-heavy workflows less painful inside IDEs | [CertView for VS Code](https://github.com/JuanTorchia/certificate-viewer-open-vscode), [CertView X.509 for JetBrains](https://github.com/JuanTorchia/X-509-Certificate-Viewer) | Marketplace plugins, offline inspection, Certificate Radar, local development CA, keystore management, real download signal |
 | Treat infrastructure config like code, not paste-in-terminal folklore | [HAProxy Config for VS Code](https://github.com/JuanTorchia/gmm-haproxy-vscode), [HAProxy Language Support for JetBrains](https://github.com/JuanTorchia/gmm-haproxy-jetbrains), [NGINX Config for VS Code](https://github.com/JuanTorchia/gmm-nginx-vscode), [NGINX Config for JetBrains](https://github.com/JuanTorchia/gmm-nginx-jetbrains), [Apache Config for VS Code](https://github.com/JuanTorchia/gmm-apache-vscode), [Caddyfile for VS Code](https://github.com/JuanTorchia/gmm-caddy-vscode), [Caddyfile for JetBrains](https://github.com/JuanTorchia/gmm-caddy-jetbrains), [Traefik Config for VS Code](https://github.com/JuanTorchia/gmm-traefik-vscode), [Traefik Config for JetBrains](https://github.com/JuanTorchia/gmm-traefik-jetbrains), [VCL Config for VS Code](https://github.com/JuanTorchia/gmm-varnish-vscode), [VCL Config for JetBrains](https://github.com/JuanTorchia/gmm-varnish-jetbrains), [Batch & CMD for JetBrains](https://github.com/JuanTorchia/gmm-batch-jetbrains) | Language servers for HAProxy, nginx, Apache, Caddy, Traefik, and Varnish/Vinyl Cache, plus Windows Batch/CMD inspections |
+| Bring self-hosted Git issues into coding-agent workspaces | [GMM Gitea & Forgejo Issues](https://github.com/JuanTorchia/gmm-gitea-orca) | [Orca Plugin Catalog](https://www.onorca.dev/plugins/JuanTorchia/gmm-gitea-orca) (`v0.1.0`): browse Gitea, Forgejo and Codeberg issues and start Orca workspaces from an issue |
 | Keep AI agents useful without removing human control | [GreenGate](https://github.com/JuanTorchia/greengate) | Auth0 CIBA approval flow, Gemini, audit-oriented agent actions |
 | Prepare signature systems for crypto-agility | [Post-Quantum Signing](https://github.com/JuanTorchia/pq-signing-demo) | ML-DSA, SLH-DSA, ECDSA, hybrid signing, software-HSM style prototype |
 | Modernize Java systems with evidence instead of vibes | [modern-java-upgrade-lab](https://github.com/JuanTorchia/modern-java-upgrade-lab), [hikaricp-pool-experiment](https://github.com/JuanTorchia/hikaricp-pool-experiment), [opentelemetry-spring-boot-lab](https://github.com/JuanTorchia/opentelemetry-spring-boot-lab) | Migration reports, PostgreSQL/k6 experiments, observability labs |
@@ -210,6 +219,7 @@ not_just_keywords:
 | [gmm-varnish-vscode](https://github.com/JuanTorchia/gmm-varnish-vscode) | Varnish and Vinyl Cache VCL language server for VS Code and Open VSX. | TypeScript, VS Code Extension API, LSP, VCL |
 | [gmm-varnish-jetbrains](https://github.com/JuanTorchia/gmm-varnish-jetbrains) | JetBrains plugin that bundles the VCL Config language server. | Kotlin, IntelliJ Platform, LSP, VCL |
 | [gmm-batch-jetbrains](https://github.com/JuanTorchia/gmm-batch-jetbrains) | JetBrains plugin for Windows Batch and CMD scripts. | Kotlin, IntelliJ Platform, PSI, Batch |
+| [gmm-gitea-orca](https://github.com/JuanTorchia/gmm-gitea-orca) | Orca plugin to browse Gitea, Forgejo and Codeberg issues and start workspaces from an issue. | TypeScript, Orca Plugin API, Gitea, Forgejo |
 | [greengate](https://github.com/JuanTorchia/greengate) | Human-approved AI agents using Auth0 CIBA and Gemini. | Next.js, Auth0, Gemini, PostgreSQL |
 | [pq-signing-demo](https://github.com/JuanTorchia/pq-signing-demo) | Post-quantum and hybrid signing prototype. | TypeScript, ML-DSA, SLH-DSA, ECDSA |
 | [awesome-curated](https://github.com/JuanTorchia/awesome-curated) | Weekly developer-tool shortlist with source links and human review. | GitHub APIs, AI-assisted curation |
