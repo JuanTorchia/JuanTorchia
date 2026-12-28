@@ -44,7 +44,7 @@ I build production-shaped tools and publish the evidence: marketplace plugins, r
 
 ## Marketplace Traction
 
-I build [GMM editor tools](https://gmmhub.net/products) for certificate inspection and infrastructure configuration. The versions below were verified on **December 26, 2026 at 17:38 UTC**. The badges update independently. Each product name links to its source code on GitHub.
+I build [GMM editor tools](https://gmmhub.net/products) for certificate inspection and infrastructure configuration. The versions below were verified on **December 28, 2026 at 12:08 UTC**. The badges update independently. Each product name links to its source code on GitHub.
 
 ### VS Code and Open VSX
 
@@ -86,11 +86,20 @@ Community plugin published in the Orca Plugin Catalog and open source on GitHub.
 
 ---
 
+## Web Products
+
+Both sites are live, with interfaces in Spanish.
+
+- [PLMfan](https://www.plmfan.com): an unofficial fan archive of the Argentine show *Paren la Mano*, with episodes since 2022 to search or browse by date and season.
+- [Dos Bandejas](https://dj.juanchi.dev) (experimental): a two-deck DJ console in the browser that mixes local audio files and YouTube videos, with a crossfader and Auto-DJ.
+
+---
+
 ## Selected Work by Problem
 
 | Problem I care about | Public work | Evidence |
 |---|---|---|
-| Let APIs and agent tools charge without taking custody of funds | [MeterKit](https://github.com/JuanTorchia/meterkit) | [MeterKit 0.3.3](https://github.com/JuanTorchia/meterkit/releases/tag/v0.3.3) includes a TypeScript SDK, CLI and project generator for USDC payments via x402. The [public beta](https://meterkit.juanchi.dev) runs on Solana devnet only. |
+| Let APIs and agent tools charge without taking custody of funds | [MeterKit](https://github.com/JuanTorchia/meterkit) | [MeterKit 0.3.4](https://github.com/JuanTorchia/meterkit/releases/tag/v0.3.4) includes a TypeScript SDK, CLI and project generator for USDC payments via x402. The [public beta](https://meterkit.juanchi.dev) runs on Solana devnet only. |
 | Make agent follow-through and document signing auditable | [DueBack](https://github.com/JuanTorchia/dueback), [SignLatch](https://github.com/JuanTorchia/signlatch) | [DueBack](https://bulbasour-503317.web.app) tracks a company’s promise until the evidence shows it was fulfilled. [SignLatch](https://signlatch.juanchi.dev) ties approval to the exact document and recipients before Foxit eSign. |
 | Make certificate-heavy workflows less painful inside IDEs | [CertView for VS Code](https://github.com/JuanTorchia/certificate-viewer-open-vscode), [CertView X.509 for JetBrains](https://github.com/JuanTorchia/X-509-Certificate-Viewer) | Marketplace plugins, offline inspection, Certificate Radar, local development CA, keystore management, real download signal |
 | Treat infrastructure config like code, not paste-in-terminal folklore | [HAProxy Config for VS Code](https://github.com/JuanTorchia/gmm-haproxy-vscode), [HAProxy Language Support for JetBrains](https://github.com/JuanTorchia/gmm-haproxy-jetbrains), [NGINX Config for VS Code](https://github.com/JuanTorchia/gmm-nginx-vscode), [NGINX Config for JetBrains](https://github.com/JuanTorchia/gmm-nginx-jetbrains), [Apache Config for VS Code](https://github.com/JuanTorchia/gmm-apache-vscode), [Caddyfile for VS Code](https://github.com/JuanTorchia/gmm-caddy-vscode), [Caddyfile for JetBrains](https://github.com/JuanTorchia/gmm-caddy-jetbrains), [Traefik Config for VS Code](https://github.com/JuanTorchia/gmm-traefik-vscode), [Traefik Config for JetBrains](https://github.com/JuanTorchia/gmm-traefik-jetbrains), [VCL Config for VS Code](https://github.com/JuanTorchia/gmm-varnish-vscode), [VCL Config for JetBrains](https://github.com/JuanTorchia/gmm-varnish-jetbrains), [Batch & CMD for JetBrains](https://github.com/JuanTorchia/gmm-batch-jetbrains) | Language servers for HAProxy, nginx, Apache, Caddy, Traefik, and Varnish/Vinyl Cache, plus Windows Batch/CMD inspections |
